@@ -1,0 +1,65 @@
+
+# 🐳 Dockerized Multi-stage build go + alpine
+
+<p align="center">
+This project is designed for building and practicing multi-stage builds, using Go and Alpine within a Docker environment.
+</p>
+
+## 📌About the Project
+
+The goal here is to practice writing a Dockerfile for a multi-stage build.
+ Multi-stage builds are primarily designed to separate the build environment from the runtime environment, ensuring that the final image contains only what is necessary for execution.
+
+## ✨Features
+- Creating an image for building a project
+- Running a service on Alpine Linux
+- Documenting installation steps and troubleshooting
+- Ready for use in a DevOps environment
+
+## 🧰 Prerequisites:
+Before running the project, the following tools must be installed:
+1- Alpine
+2- Docker
+3- Git
+
+Checking for installation:
+
+```bash
+docker --version
+git --version
+```
+
+
+Then, build the Docker image:
+
+```bash
+docker build -t go-app .
+```
+
+And run the container:
+
+```bash
+docker run -d \
+  --name go \
+  -p 8081:8081 \
+  go-app
+```
+
+
+## 📁 Project Structure
+
+```text
+project/
+├── Dockerfile
+└── main.go
+└──README.md
+```
+
+## 🛠️ Technologies
+
+| Tools| Application|
+|---|---|
+| Docker |Container creation and execution |
+| Ubuntu | Server operating system |
+| Git | Project version management|
+| Bash | Automation of installation processes |
